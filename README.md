@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Monika 👋
 
-<!--
-**monikapillappa/monikapillappa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Student | Aspiring Engineer
 
-Here are some ideas to get you started:
+I'm learning programming and electronics while building my engineering skills step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Python programming and problem solving
+- Digital Electronics and Circuit Design
+- Core Electronics and GATE preparation
+- Git and GitHub
+
+## 🛠️ Skills I'm Developing
+- C and Python
+- Digital Logic Design
+- Data Structures and Algorithms
+- Engineering Projects
+
+## 🎯 My Goals
+- Solve coding problems consistently
+- Build practical electronics projects
+- Strengthen my ECE fundamentals
+- Prepare for internships and technical opportunities
+
+## 📂 Projects
+Projects will be added here as I complete them.
+
+## 📫 Connect With Me
+- GitHub: [@monikapillappa](https://github.com/monikapillappa)
+
+---
+*Learning step by step. Building one project at a time.*
